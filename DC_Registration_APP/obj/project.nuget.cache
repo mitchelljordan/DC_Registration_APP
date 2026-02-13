@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "8OkB3qQoUa4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mitch\\Desktop\\resumeProjects\\DC_Registration_APP\\DC_Registration_APP\\DC_Registration_APP.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mitch\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
